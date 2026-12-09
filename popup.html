@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{width:260px;margin:0;font:13px system-ui,sans-serif;background:#140b0d;color:#f3e9ea}
+.wrap{padding:16px}
+h1{font-size:17px;margin:0 0 2px;display:flex;align-items:center;gap:8px}
+h1 img{width:24px;height:24px}
+.sub{color:#b9a1a5;font-size:11px;margin-bottom:14px}
+.big{background:#22141a;border-radius:14px;padding:14px;text-align:center;margin-bottom:10px}
+.big b{font-size:26px;color:#ff4d5e;display:block}
+button{width:100%;border:0;border-radius:999px;padding:10px;margin-top:8px;font-weight:600;cursor:pointer;color:#fff}
+#toggle.on{background:#c8102e}#toggle.off{background:#4a3a3e}
+#site{background:#2c1d22}#site.allowed{background:#7a5c00}
+.host{color:#b9a1a5;font-size:11px;text-align:center;margin-top:6px;word-break:break-all}
+</style></head><body><div class="wrap">
+<h1><img src="icons/48.png" alt="">Lily Block</h1>
+<div class="sub">Ads and trackers, gone.</div>
+<div class="big"><b id="count">0</b>blocked on this tab</div>
+<button id="toggle" class="on">Blocking ON</button>
+<button id="site">Pause on this site</button>
+<div class="host" id="host"></div>
+</div><script src="popup.js"></script></body></html>
