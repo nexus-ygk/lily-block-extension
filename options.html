@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Lily Block settings</title><style>
+body{margin:0;font:14px system-ui,sans-serif;background:#140b0d;color:#f3e9ea}
+main{max-width:640px;margin:0 auto;padding:28px 20px}
+h1{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 0 4px}
+h1 img{width:32px;height:32px}
+h2{font-size:15px;margin:0 0 4px}
+p.hint{color:#b9a1a5;font-size:12px;margin:0 0 10px}
+section{background:#22141a;border-radius:14px;padding:16px;margin-top:16px}
+form{display:flex;gap:8px}
+input[type=text]{flex:1;background:#140b0d;border:1px solid #4a3a3e;border-radius:8px;color:#f3e9ea;padding:8px}
+button{border:0;border-radius:999px;padding:8px 14px;font-weight:600;cursor:pointer;color:#fff;background:#c8102e}
+button.ghost{background:#2c1d22}
+ul{list-style:none;padding:0;margin:10px 0 0}
+li{display:flex;justify-content:space-between;align-items:center;padding:6px 8px;border-bottom:1px solid #2c1d22}
+li button{padding:4px 10px;font-size:12px;background:#4a3a3e}
+.empty{color:#806a6e;font-size:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+#msg{color:#ffcf66;font-size:12px;margin-top:8px;min-height:16px}
+kbd{background:#2c1d22;border-radius:4px;padding:1px 5px}
+</style></head><body><main>
+<h1><img src="icons/48.png" alt="">Lily Block settings</h1>
+<p class="hint">Everything is stored only in this browser. Shortcut: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> pauses or resumes the current site (change it at chrome://extensions/shortcuts).</p>
+
+<section>
+  <h2>Paused sites</h2>
+  <p class="hint">Lily Block does nothing on these sites or their subdomains.</p>
+  <form id="allowForm"><input type="text" id="allowIn" placeholder="example.com"><button>Add</button></form>
+  <ul id="allowList"></ul>
+</section>
+
+<section>
+  <h2>My blocked domains</h2>
+  <p class="hint">Extra domains to block everywhere (and their subdomains), on top of the built-in list.</p>
+  <form id="customForm"><input type="text" id="customIn" placeholder="tracker.example.net"><button>Block</button></form>
+  <ul id="customList"></ul>
+</section>
+
+<section>
+  <h2>Backup</h2>
+  <p class="hint">Export your settings to a file, or import them on another computer.</p>
+  <div class="row">
+    <button id="export" class="ghost">Export settings</button>
+    <button id="importBtn" class="ghost">Import settings</button>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+    <button id="reset" class="ghost">Reset hidden-ads counter</button>
+  </div>
+  <div id="msg"></div>
+</section>
+</main><script src="lib.js"></script><script src="options.js"></script></body></html>
